@@ -19,7 +19,7 @@ Lo hicimos con Java Swing y MySQL, y el código sigue el patrón MVC (Modelo, Vi
 3. Dentro de `addcars`, ir a Importar y cargar el archivo `addcars.sql` del repositorio.
 4. En NetBeans, abrir el proyecto desde File > Open Project.
 5. Ejecutarlo con Run (F6).
-
+ 
 El programa se conecta con el usuario `root` sin contraseña. Si tu MySQL usa otros datos, hay que cambiarlos en `src/Conexion/ConexionBD.java`.
 
 ## Usuarios de prueba
